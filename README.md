@@ -1,4 +1,4 @@
-# Calculadora de ejemplo
+# Calculadora en Java
 
 SEGUNDO MOVIMIENTO
 
