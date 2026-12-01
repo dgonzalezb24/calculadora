@@ -1,6 +1,5 @@
-# Calculadora en Java
+# SEGUNDO MOVIMIENTO
 
-SEGUNDO MOVIMIENTO
 
 Se acabó
 El odio me arrolló la razón
