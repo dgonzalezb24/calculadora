@@ -11,4 +11,7 @@ public class Calculadora {
     public static int maximo(int a, int b) {
     return Math.max(a, b);
     }
+    public int minimo(int a, int b) {
+    return Math.min(a, b);
+}
 }
